@@ -37,7 +37,7 @@ I like making things,, but only when I know what I want.
 
 | Repo | Description |
 |---|---|
-| [**tiatya**](https://github.com/QA-Justice/tiatya-bridge-docs) | A personal AI agent you talk to on Discord, keeping records in an Obsidian vault |
+| [**tiatya**](https://github.com/QA-Justice/tiatya-bridge-docs) | Discord–Obsidian AI agent with requirement-to-test traceability and automated CI reports |
 
 
 <details>
@@ -84,6 +84,6 @@ I like making things,, but only when I know what I want.
 
 | Repo | 설명 |
 |---|---|
-| [**tiatya**](https://github.com/QA-Justice/tiatya-bridge-docs) | Discord로 대화하며 Obsidian vault에 기록을 남기는 개인 AI 에이전트 |
+| [**tiatya**](https://github.com/QA-Justice/tiatya-bridge-docs) | 요구사항–테스트 추적과 CI 결과 보고서를 갖춘 Discord·Obsidian 개인 AI 에이전트 |
 
 </details>
