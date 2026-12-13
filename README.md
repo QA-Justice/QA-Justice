@@ -37,7 +37,7 @@ I like making things,, but only when I know what I want.
 
 | Repo | Description |
 |---|---|
-| [**tiatya**](https://github.com/QA-Justice/tiatya-bridge-docs) | A personal AI agent harness with requirements-based testing and behavioral evaluation ([QA Portal](https://qa-justice.github.io/tiatya-bridge-docs/)) |
+| [**tiatya**](https://github.com/QA-Justice/tiatya-bridge-docs) | A personal AI agent harness with requirements-based testing and behavioral evaluation ([tiatya-bridge-docs](https://qa-justice.github.io/tiatya-bridge-docs/)) |
 
 <details>
 <summary>한국어</summary>
