@@ -37,11 +37,7 @@ I like making things,, but only when I know what I want.
 
 | Repo | Description |
 |---|---|
-| [**tiatya**](https://github.com/QA-Justice/tiatya-bridge-docs) | Discord–Obsidian AI agent with requirement-to-test traceability and automated CI reports |
-
-- Specs and test reports stay synced to code by ID ([Spec](https://qa-justice.github.io/tiatya-bridge-docs/) · [Report](https://qa-justice.github.io/tiatya-bridge-docs/tr.html))
-- CI blocks broken refs or stale docs, masks server paths, and auto-opens PRs
-
+| [**tiatya**](https://github.com/QA-Justice/tiatya-bridge-docs) | A personal AI agent harness with requirements-based testing and behavioral evaluation ([QA Portal](https://qa-justice.github.io/tiatya-bridge-docs/)) |
 
 <details>
 <summary>한국어</summary>
@@ -87,9 +83,6 @@ I like making things,, but only when I know what I want.
 
 | Repo | 설명 |
 |---|---|
-| [**tiatya**](https://github.com/QA-Justice/tiatya-bridge-docs) | 요구사항–테스트 추적과 CI 결과 보고서를 갖춘 Discord·Obsidian 개인 AI 에이전트 |
-
-- 요구–인수기준–시험 ID 추적 기반 [명세서](https://qa-justice.github.io/tiatya-bridge-docs/) · [시험 보고서](https://qa-justice.github.io/tiatya-bridge-docs/tr.html) (코드 변경 시 자동 동기화)
-- 참조 오류·구버전 문서 CI 차단, 민감 정보 마스킹 후 PR 자동 배포
+| [**tiatya**](https://github.com/QA-Justice/tiatya-bridge-docs) | 요구사항 기반 테스트와 행동 평가를 갖춘 개인 AI 에이전트 하네스 ([QA 포털](https://qa-justice.github.io/tiatya-bridge-docs/)) |
 
 </details>
